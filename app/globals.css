@@ -1,26 +1,79 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core palette */
+  --color-background: #f8f7f4;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f0ede6;
+  --color-text: #1a1714;
+  --color-text-muted: #6b6560;
+  --color-border: #e2ddd6;
+
+  /* Brand / primary */
+  --color-primary: #2d6a4f;
+  --color-primary-hover: #1b4332;
+  --color-primary-fg: #ffffff;
+
+  /* Streak states */
+  --color-streak-active: #f4a261;
+  --color-streak-fire: #e76f51;
+  --color-streak-broken: #a8a29e;
+
+  /* Danger */
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-fg: #ffffff;
+
+  /* Building stage colors - tinted greens growing to gold */
+  --color-building-new: #d6d3d1;
+  --color-building-stage1: #a3b899;
+  --color-building-stage2: #6a9e72;
+  --color-building-stage3: #3d7a57;
+  --color-building-stage4: #2d6a4f;
+  --color-building-stage5: #b8860b;
+  --color-building-decay: #78716c;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-text);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --color-background: #0f0e0c;
+    --color-surface: #1c1a17;
+    --color-surface-raised: #252219;
+    --color-text: #f5f0e8;
+    --color-text-muted: #a09890;
+    --color-border: #3a3530;
+
+    --color-primary: #52b788;
+    --color-primary-hover: #74c69d;
+    --color-primary-fg: #0f0e0c;
+
+    --color-streak-active: #f4a261;
+    --color-streak-fire: #e76f51;
+    --color-streak-broken: #6b6560;
+
+    --color-danger: #f87171;
+    --color-danger-hover: #fca5a5;
+    --color-danger-fg: #0f0e0c;
+
+    --color-building-new: #44403c;
+    --color-building-stage1: #4a6741;
+    --color-building-stage2: #3d7a57;
+    --color-building-stage3: #52b788;
+    --color-building-stage4: #74c69d;
+    --color-building-stage5: #ffd700;
+    --color-building-decay: #57534e;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-sans, Arial, Helvetica, sans-serif);
 }
